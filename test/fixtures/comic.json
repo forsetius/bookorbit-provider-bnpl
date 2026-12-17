@@ -1,0 +1,29 @@
+{
+  "nextPage": "https://data.bn.org.pl/api/institutions/bibs.json?id=1126075&limit=1&sinceId=1126076",
+  "bibs": [
+    {
+      "id": 1126075,
+      "deleted": false,
+      "kind": "książka",
+      "title": "Asteriks gladiator / Asterix gladiateur, Asterix z. 3 Asterix ; 3",
+      "publicationYear": "1992",
+      "marc": {
+        "fields": [
+          {"008": "980713s1992    pl a         |000 0 pol  "},
+          {"041": {"ind1": "1", "ind2": " ", "subfields": [{"a": "pol"}, {"h": "fre"}]}},
+          {"100": {"ind1": "1", "ind2": " ", "subfields": [{"a": "Goscinny, René"}, {"d": "(1926-1977)"}]}},
+          {"245": {"ind1": "1", "ind2": "0", "subfields": [{"a": "Asteriks gladiator /"}, {"c": "tekst Gościnny, rys. Uderzo ; [przekł. z fr. Jolanta Sztuczyńska]."}]}},
+          {"260": {"ind1": " ", "ind2": " ", "subfields": [{"a": "Warszawa :"}, {"b": "Egmont Poland,"}, {"c": "[1992]"}, {"e": "(dr. w Belgii)."}]}},
+          {"300": {"ind1": " ", "ind2": " ", "subfields": [{"a": "48 s. :"}, {"b": "il. kolor. ;"}, {"c": "29 cm."}]}},
+          {"380": {"ind1": " ", "ind2": " ", "subfields": [{"a": "Książki"}]}},
+          {"490": {"ind1": "1", "ind2": " ", "subfields": [{"a": "Asterix / R. Goscinny, A. Uderzo ;"}, {"v": "z. 3"}]}},
+          {"655": {"ind1": " ", "ind2": "7", "subfields": [{"a": "Komiks"}, {"2": "DBN"}]}},
+          {"700": {"ind1": "1", "ind2": " ", "subfields": [{"a": "Sztuczyńska, Jolanta"}, {"e": "Tłumaczenie"}]}},
+          {"700": {"ind1": "1", "ind2": " ", "subfields": [{"a": "Uderzo, Albert"}, {"d": "(1927-2020)"}]}},
+          {"710": {"ind1": "2", "ind2": " ", "subfields": [{"a": "Egmont Polska"}, {"4": "pbl"}]}},
+          {"830": {"ind1": " ", "ind2": "0", "subfields": [{"a": "Asterix ;"}, {"v": "3"}]}}
+        ]
+      }
+    }
+  ]
+}

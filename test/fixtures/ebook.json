@@ -1,0 +1,25 @@
+{
+  "nextPage": "https://data.bn.org.pl/api/institutions/bibs.json?id=5321208&limit=1&sinceId=5321209",
+  "bibs": [
+    {
+      "id": 5321208,
+      "deleted": false,
+      "kind": "e-book",
+      "title": "Lalka /",
+      "publicationYear": "2015",
+      "marc": {
+        "fields": [
+          {"008": "160923s2015    pl      o    |000 f pol  "},
+          {"020": {"ind1": " ", "ind2": " ", "subfields": [{"a": "9788377792094"}]}},
+          {"100": {"ind1": "1", "ind2": " ", "subfields": [{"a": "Prus, Bolesław"}, {"d": "(1847-1912)"}]}},
+          {"245": {"ind1": "1", "ind2": "0", "subfields": [{"a": "Lalka /"}, {"c": "Bolesław Prus."}]}},
+          {"260": {"ind1": " ", "ind2": " ", "subfields": [{"a": "[Warszawa] :"}, {"b": "Wydawnictwo MG,"}, {"c": "cop. 2015."}]}},
+          {"380": {"ind1": " ", "ind2": " ", "subfields": [{"a": "E-booki"}]}},
+          {"655": {"ind1": " ", "ind2": "7", "subfields": [{"a": "Dokumenty elektroniczne"}, {"2": "DBN"}]}},
+          {"655": {"ind1": " ", "ind2": "7", "subfields": [{"a": "Powieść polska"}, {"y": "19 w."}, {"2": "DBN"}]}},
+          {"710": {"ind1": "2", "ind2": " ", "subfields": [{"a": "Wydawnictwo MG, Ewa Malinowska-Grupińska"}, {"4": "pbl"}]}}
+        ]
+      }
+    }
+  ]
+}

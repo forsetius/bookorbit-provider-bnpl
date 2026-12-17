@@ -1,0 +1,25 @@
+{
+  "nextPage": "https://data.bn.org.pl/api/institutions/bibs.json?id=1917178&limit=1&sinceId=1917179",
+  "bibs": [
+    {
+      "id": 1917178,
+      "deleted": false,
+      "kind": "audiobook",
+      "title": "Lalka /",
+      "publicationYear": "2003",
+      "marc": {
+        "fields": [
+          {"008": "070530s2003    pl nnn         nn   pol  "},
+          {"020": {"ind1": " ", "ind2": " ", "subfields": [{"z": "837294007x"}]}},
+          {"100": {"ind1": "1", "ind2": " ", "subfields": [{"a": "Prus, Bolesław"}, {"d": "(1847-1912)"}]}},
+          {"245": {"ind1": "1", "ind2": "0", "subfields": [{"a": "Lalka /"}, {"c": "Bolesław Prus."}]}},
+          {"260": {"ind1": " ", "ind2": " ", "subfields": [{"a": "Warszawa :"}, {"b": "\"RTW\","}, {"c": "[2003]."}]}},
+          {"300": {"ind1": " ", "ind2": " ", "subfields": [{"a": "6 kaset magnetofonowych :"}, {"b": "stereo., Dolby."}]}},
+          {"380": {"ind1": " ", "ind2": " ", "subfields": [{"a": "Audiobooki"}]}},
+          {"655": {"ind1": " ", "ind2": "7", "subfields": [{"a": "Powieść polska"}, {"y": "19 w."}, {"2": "DBN"}]}},
+          {"700": {"ind1": "1", "ind2": " ", "subfields": [{"a": "Zapasiewicz, Zbigniew"}, {"d": "(1934-2009)"}, {"e": "Wykonanie"}]}}
+        ]
+      }
+    }
+  ]
+}
