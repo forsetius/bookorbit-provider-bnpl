@@ -1,0 +1,31 @@
+{
+  "nextPage": "https://data.bn.org.pl/api/institutions/bibs.json?id=5474567&limit=1&sinceId=5474568",
+  "bibs": [
+    {
+      "id": 5474567,
+      "deleted": false,
+      "kind": "książka",
+      "title": "Venus in furs = Wenus w futrze : z podręcznym słownikiem angielsko-polskim / Venus im Peltz, Wenus w futrze Ze słownikiem (seria)",
+      "publicationYear": "2016",
+      "marc": {
+        "fields": [
+          {"008": "170313s2016    pl           |000 f eng  "},
+          {"020": {"ind1": " ", "ind2": " ", "subfields": [{"a": "9788365646156"}, {"c": "zł 29"}]}},
+          {"041": {"ind1": "1", "ind2": " ", "subfields": [{"a": "eng"}, {"h": "ger"}]}},
+          {"100": {"ind1": "1", "ind2": " ", "subfields": [{"a": "Sacher-Masoch, Leopold von"}, {"d": "(1836-1895)"}, {"e": "Autor"}]}},
+          {"245": {"ind1": "1", "ind2": "0", "subfields": [{"a": "Venus in furs ="}, {"b": "Wenus w futrze : z podręcznym słownikiem angielsko-polskim /"}, {"c": "Leopold von Sacher-Masoch."}]}},
+          {"260": {"ind1": " ", "ind2": " ", "subfields": [{"a": "Ruda Śląska :"}, {"b": "Ze Słownikiem,"}, {"c": "2016."}]}},
+          {"300": {"ind1": " ", "ind2": " ", "subfields": [{"a": "276, [1] strona ;"}, {"c": "21 cm."}]}},
+          {"380": {"ind1": " ", "ind2": " ", "subfields": [{"a": "Książki"}]}},
+          {"380": {"ind1": " ", "ind2": " ", "subfields": [{"a": "Proza"}]}},
+          {"380": {"ind1": " ", "ind2": " ", "subfields": [{"a": "Publikacje dydaktyczne"}]}},
+          {"490": {"ind1": "1", "ind2": " ", "subfields": [{"a": "Ze Słownikiem. Erotica"}]}},
+          {"655": {"ind1": " ", "ind2": "7", "subfields": [{"a": "Materiały pomocnicze"}, {"2": "DBN"}]}},
+          {"655": {"ind1": " ", "ind2": "7", "subfields": [{"a": "Powieść"}, {"2": "DBN"}]}},
+          {"710": {"ind1": "2", "ind2": " ", "subfields": [{"a": "Wydawnictwo [ze słownikiem]"}, {"e": "Wydawca"}, {"4": "pbl"}]}},
+          {"830": {"ind1": " ", "ind2": "0", "subfields": [{"a": "Ze słownikiem (seria)"}]}}
+        ]
+      }
+    }
+  ]
+}

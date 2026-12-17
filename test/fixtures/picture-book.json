@@ -1,0 +1,30 @@
+{
+  "nextPage": "https://data.bn.org.pl/api/institutions/bibs.json?id=1140732&limit=1&sinceId=1140733",
+  "bibs": [
+    {
+      "id": 1140732,
+      "deleted": false,
+      "kind": "książka",
+      "title": "Bardzo głodna gąsienica / Very hungry caterpillar",
+      "publicationYear": "1998",
+      "marc": {
+        "fields": [
+          {"008": "980731s1998    pl a         |000 0 pol d"},
+          {"020": {"ind1": " ", "ind2": " ", "subfields": [{"a": "8387571687"}]}},
+          {"041": {"ind1": "1", "ind2": " ", "subfields": [{"a": "pol"}, {"h": "eng"}]}},
+          {"100": {"ind1": "1", "ind2": " ", "subfields": [{"a": "Carle, Eric"}, {"d": "(1929-2021)"}]}},
+          {"245": {"ind1": "1", "ind2": "0", "subfields": [{"a": "Bardzo głodna gąsienica /"}, {"c": "Eric Carle ; [tł. z ang. Ernest Bryll]."}]}},
+          {"260": {"ind1": " ", "ind2": " ", "subfields": [{"a": "Warszawa :"}, {"b": "Philip Wilson,"}, {"c": "cop. 1998"}, {"e": "([s.l. :"}, {"f": "s.n.])."}]}},
+          {"300": {"ind1": " ", "ind2": " ", "subfields": [{"a": "[24] s. :"}, {"b": "il. kolor. ;"}, {"c": "22 x 30 cm."}]}},
+          {"380": {"ind1": " ", "ind2": " ", "subfields": [{"a": "Książki"}]}},
+          {"380": {"ind1": " ", "ind2": " ", "subfields": [{"a": "Proza"}]}},
+          {"655": {"ind1": " ", "ind2": "7", "subfields": [{"a": "Broszura"}, {"2": "DBN"}]}},
+          {"655": {"ind1": " ", "ind2": "7", "subfields": [{"a": "Książka obrazkowa"}, {"2": "DBN"}]}},
+          {"655": {"ind1": " ", "ind2": "7", "subfields": [{"a": "Książka-zabawka"}, {"2": "DBN"}]}},
+          {"655": {"ind1": " ", "ind2": "7", "subfields": [{"a": "Opowiadania i nowele"}, {"2": "DBN"}]}},
+          {"700": {"ind1": "1", "ind2": " ", "subfields": [{"a": "Bryll, Ernest"}, {"d": "(1935-2024)"}, {"e": "Tłumaczenie"}]}}
+        ]
+      }
+    }
+  ]
+}

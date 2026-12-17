@@ -1,0 +1,32 @@
+{
+  "nextPage": "https://data.bn.org.pl/api/institutions/bibs.json?id=2704411&limit=1&sinceId=2704412",
+  "bibs": [
+    {
+      "id": 2704411,
+      "deleted": false,
+      "kind": "audiobook",
+      "title": "Ostatnie życzenie (pol.) Ostatnie życzenie. Cz. 1 / Wiedźmin",
+      "publicationYear": "2011",
+      "marc": {
+        "fields": [
+          {"008": "120124s2011    pl nnnn        fn n pol  "},
+          {"020": {"ind1": " ", "ind2": " ", "subfields": [{"a": "9788375780420"}]}},
+          {"041": {"ind1": "0", "ind2": " ", "subfields": [{"a": "pol"}]}},
+          {"100": {"ind1": "1", "ind2": " ", "subfields": [{"a": "Sapkowski, Andrzej"}, {"d": "(1948- )"}, {"e": "Autor"}]}},
+          {"245": {"ind1": "1", "ind2": "0", "subfields": [{"a": "Ostatnie życzenie."}, {"n": "Cz. 1 /"}, {"c": "Andrzej Sapkowski."}]}},
+          {"260": {"ind1": " ", "ind2": " ", "subfields": [{"a": "Warszawa :"}, {"b": "Niezależna Oficyna Wydawnicza Nowa,"}, {"c": "cop. 2011."}]}},
+          {"300": {"ind1": " ", "ind2": " ", "subfields": [{"a": "1 CD (5 godz. 1 min) :"}, {"b": "zapis cyfrowy, stereo. ;"}, {"c": "12 cm."}]}},
+          {"380": {"ind1": " ", "ind2": " ", "subfields": [{"a": "Audiobooki"}]}},
+          {"380": {"ind1": " ", "ind2": " ", "subfields": [{"a": "Proza"}]}},
+          {"490": {"ind1": "1", "ind2": " ", "subfields": [{"a": "Wiedźmin / Andrzej Sapkowski"}]}},
+          {"655": {"ind1": " ", "ind2": "7", "subfields": [{"a": "Opowiadania i nowele"}, {"2": "DBN"}]}},
+          {"655": {"ind1": " ", "ind2": "7", "subfields": [{"a": "Fantasy"}, {"2": "DBN"}]}},
+          {"700": {"ind1": "1", "ind2": " ", "subfields": [{"a": "Banaszyk, Krzysztof"}, {"d": "(1970-2024)"}, {"e": "Wykonanie"}]}},
+          {"700": {"ind1": "1", "ind2": " ", "subfields": [{"a": "Dereszowska, Anna"}, {"d": "(1981- )"}, {"e": "Wykonanie"}]}},
+          {"700": {"ind1": "1", "ind2": " ", "subfields": [{"a": "Gosztyła, Krzysztof"}, {"d": "(1956- )"}, {"e": "Wykonanie"}]}},
+          {"710": {"ind1": "2", "ind2": " ", "subfields": [{"a": "SuperNowa"}, {"e": "Wydawca"}, {"4": "pbl"}]}}
+        ]
+      }
+    }
+  ]
+}

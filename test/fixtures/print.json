@@ -1,0 +1,26 @@
+{
+  "nextPage": "https://data.bn.org.pl/api/institutions/bibs.json?id=1004401&limit=1&sinceId=1004402",
+  "bibs": [
+    {
+      "id": 1004401,
+      "deleted": false,
+      "kind": "książka",
+      "title": "Lalka /",
+      "publicationYear": "1995",
+      "marc": {
+        "fields": [
+          {"008": "970510s1995    pl           |000 f pol  "},
+          {"020": {"ind1": " ", "ind2": " ", "subfields": [{"a": "830602432X"}]}},
+          {"100": {"ind1": "1", "ind2": " ", "subfields": [{"a": "Prus, Bolesław"}, {"d": "(1847-1912)"}]}},
+          {"245": {"ind1": "1", "ind2": "0", "subfields": [{"a": "Lalka /"}, {"c": "Bolesław Prus [pseud.]."}]}},
+          {"260": {"ind1": " ", "ind2": " ", "subfields": [{"a": "Warszawa :"}, {"b": "Państ. Instytut Wydawniczy,"}, {"c": "1995"}, {"e": "(Krak. :"}, {"f": "DWWLA)."}]}},
+          {"300": {"ind1": " ", "ind2": " ", "subfields": [{"a": "812, [4] s. ;"}, {"c": "20 cm."}]}},
+          {"380": {"ind1": " ", "ind2": " ", "subfields": [{"a": "Książki"}]}},
+          {"380": {"ind1": " ", "ind2": " ", "subfields": [{"a": "Proza"}]}},
+          {"655": {"ind1": " ", "ind2": "7", "subfields": [{"a": "Powieść"}, {"2": "DBN"}]}},
+          {"710": {"ind1": "2", "ind2": " ", "subfields": [{"a": "Państwowy Instytut Wydawniczy"}, {"4": "pbl"}]}}
+        ]
+      }
+    }
+  ]
+}
